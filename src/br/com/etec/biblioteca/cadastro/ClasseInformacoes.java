@@ -16,4 +16,48 @@ public class ClasseInformacoes {
 		this.autoresAt = autor;
 		this.titulosAt = titulo;
 	}
+	//getters
+	public String getSubTitulo(){
+		 return subtitulosAt;
+	}
+	public int getNumerosPaginas(){
+		 return numerosPaginasAt;
+	}
+	public String getAutores(){
+		 return autoresAt;
+	}
+	public String getTitulo(){
+		 return titulosAt;
+	}
+	public String getGenero(){
+		 return generosAt;
+	}
+	
+	//Setters
+	public void setAutores(String name){
+		this.autoresAt = name;
+	}
+	
+	public void setTitulos(String title){
+		this.titulosAt = title;
+	}
+	
+	public void setSubtitulo(String subtitle){
+		this.subtitulosAt = subtitle;
+	}
+	public void setGeneros(String gender){
+		this.generosAt = gender;
+	}
+	public void setNumerosPaginas(int page){
+		this.numerosPaginasAt = page;
+	}
+	// Método próprio
+	public void mostrarDados(){
+		System.out.println("Informações do produto");
+		System.out.println(titulosAt);
+		System.out.println("subtitulosAt");
+		System.out.println("autoresAt");
+		System.out.println("generosAt");
+		System.out.println("numerosPaginasAt");
+	}
 }
