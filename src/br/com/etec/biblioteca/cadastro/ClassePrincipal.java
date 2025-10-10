@@ -1,10 +1,39 @@
 package br.com.etec.biblioteca.cadastro;
 
+import java.util.Scanner;
+
 public class ClassePrincipal {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-
+		// MENU DO SISTEMA
+		//Scanner = Input = Pegar valor
+		Scanner dadosLivro_obj = new Scanner(System.in);
+		int opcao_var;
+		do{
+			System.out.println(":::MENU DO SISTEMA:::");
+			System.out.println("[1] Cadastrar livro");
+			System.out.println("[2] Imprimir dados do livro");
+			System.out.println("[0] Sair do sistema");
+			
+			System.out.println("/n/n/n");// pular 3 linhas
+			System.out.println("Informorme a opção desejada:");
+			
+			//Passar o valor para a variável
+			opcao_var = dadosLivro_obj.nextInt();
+			switch(opcao_var){
+			case 1:
+				System.out.println("Opção 1 ativada.");
+				break;
+			case 2:
+				System.out.println("Opção 2 ativada.");
+				break;
+			case 3:
+			System.out.println("Informar uma ação válida.");
+			break;
+			}
+		} while(opcao_var != 0);
+		dadosLivro_obj.close();
+			
+		}
 	}
 
-}
